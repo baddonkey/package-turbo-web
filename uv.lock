@@ -452,15 +452,15 @@ wheels = [
 
 [[package]]
 name = "msoffcrypto-tool"
-version = "6.1.0"
+version = "6.1.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "cryptography" },
     { name = "olefile" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/09/f3/4256235af3e868097dc270627159c672a8d00573833c91669526d025c810/msoffcrypto_tool-6.1.0.tar.gz", hash = "sha256:e2d7dfca6ff69cf3da0a7225329e6c26febb4360f329db4937d6ee527fdd2569", size = 41025, upload-time = "2026-11-03T18:19:38.15Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/b1/1b/c585468213a107fafa5534b187628e1cc98e28788383a5b1ac7bb239c715/msoffcrypto_tool-6.1.1.tar.gz", hash = "sha256:e94cbb3ce68db9bc45f0cba9e959ee1baf184585e78686479da72493aa5028c0", size = 41834, upload-time = "2026-12-12T20:46:08.271Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/95/9e/d6a7b1e343d8cea4ac63a1b672ca7eed491ef5fce1813308942d96fca8e1/msoffcrypto_tool-6.1.0-py3-none-any.whl", hash = "sha256:32ced1299858018e6c1ca3d0007127335dbcff90e777a77eb52f92d5112869f8", size = 49366, upload-time = "2026-11-03T18:19:39.431Z" },
+    { url = "https://files.pythonhosted.org/packages/71/63/4ef20ae913c93be1986f1be5f39f157c2637e973417ccb9623bc46eaa0de/msoffcrypto_tool-6.1.1-py3-none-any.whl", hash = "sha256:b863ea9f9e5007ad6c9767d639a2713a79f473176446bd044972b999c1a94090", size = 49652, upload-time = "2026-12-12T20:46:09.178Z" },
 ]
 
 [[package]]
